@@ -92,7 +92,7 @@
         }
         counterObserver.unobserve(entry.target);
 
-        // Меняем только текст с цифрой, подпись внутри <strong> не трогаем
+        // Меняем только текст с цифрой, подпись внутри <b> не трогаем
         const textNode = entry.target.firstChild;
         if (textNode && textNode.nodeType === Node.TEXT_NODE) {
           runCounter(textNode);
@@ -101,7 +101,7 @@
     }, { threshold: 0.5 });
 
     if (!lessMotion) {
-      document.querySelectorAll(".stat strong").forEach(function (number) {
+      document.querySelectorAll(".stat b").forEach(function (number) {
         counterObserver.observe(number);
       });
     }
@@ -169,7 +169,7 @@
 
     let hideTimer;
 
-    // Делаем функцию общей, чтобы её мог вызвать order-form.js
+    // Делаем функцию общей, чтобы её мог вызвать task12.js
     window.showToast = function (text) {
       toast.textContent = text;
       toast.classList.add("show");
@@ -182,7 +182,7 @@
 
     document.querySelectorAll("form[action]").forEach(function (form) {
       form.addEventListener("submit", function () {
-        // У формы заказа своя подсказка
+        // У формы заказа (задание 12) своя подсказка
         if (form.dataset.ownToast) {
           return;
         }
