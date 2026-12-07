@@ -22,8 +22,12 @@
     <div class="more">
       <button class="more-btn" type="button" aria-expanded="false">Ещё<span class="chev">›</span></button>
       <div class="more-menu">
-        <a href="plywood.html#table" target="_self"><strong>Сравнительная таблица</strong><span class="menu-note">Закладка на странице «О фанере»</span></a>
-        <a href="https://fanerra.ru" target="_blank" rel="noopener"><strong>fanerra.ru — о фанере ↗</strong><span class="menu-note">Внешний сайт, откроется в новом окне</span></a>
+        <a href="tasks.html" target="_self"><b>Учебные задания</b><small>Все 15 заданий и где их найти</small></a>
+        <a href="task13.html" target="_self"><b>13. DOM_JS</b><small>Считываем информацию из DOM</small></a>
+        <a href="task14.html" target="_self"><b>14. Кириллица → латиница</b><small>Изменяем паспорт по клику</small></a>
+        <a href="algo.html" target="_self"><b>14. Алгоритмическая задача</b><small>Решение алгоритмической задачи</small></a>
+        <a href="plywood.html#table" target="_self"><b>Сравнительная таблица</b><small>Закладка на странице «О фанере»</small></a>
+        <a href="https://fanerra.ru" target="_blank" rel="noopener"><b>fanerra.ru — о фанере ↗</b><small>Внешний сайт, откроется в новом окне</small></a>
       </div>
     </div>
   </nav>
@@ -40,8 +44,12 @@
     <a href="plywood.html" target="_self" aria-current="page">О фанере</a>
     <a href="process.html" target="_self">Как мы работаем</a>
     <a href="about.html" target="_self">О компании</a>
-    <a class="small" href="plywood.html#table" target="_self">Сравнительная таблица</a>
-    <a class="small" href="https://fanerra.ru" target="_blank" rel="noopener">fanerra.ru — о фанере ↗</a>
+    <a href="tasks.html" target="_self">Учебные задания</a>
+    <a href="task13.html" target="_self">13. DOM_JS</a>
+    <a href="task14.html" target="_self">14. Кириллица → латиница</a>
+    <a href="algo.html" target="_self">14. Алгоритмическая задача</a>
+    <a href="plywood.html#table" target="_self">Сравнительная таблица</a>
+    <a href="https://fanerra.ru" target="_blank" rel="noopener">fanerra.ru — о фанере ↗</a>
     <a class="small menu-phone" href="tel:+79197530101">+7 919 753-01-01</a>
   </nav>
 </div>
@@ -73,7 +81,7 @@
         <div class="foot">
           <a class="btn btn-normal" href="catalog.html#birch" target="_self">Смотреть размеры и цены</a>
           <a class="thumb" href="assets/photo/type-birch.jpg" target="_blank" rel="noopener">
-            <img src="assets/photo/type-birch.jpg" alt="Березовая фанера — миниатюра">
+            <img src="assets/photo/type-birch.jpg" width="84" height="56" alt="Березовая фанера — миниатюра">
             <span>Нажмите на миниатюру, чтобы открыть фото 600 × 400 px в новой вкладке.</span>
           </a>
         </div>
@@ -90,7 +98,7 @@
         <div class="foot">
           <a class="btn btn-normal" href="catalog.html#conifer" target="_self">Смотреть размеры и цены</a>
           <a class="thumb" href="assets/photo/type-conifer.jpg" target="_blank" rel="noopener">
-            <img src="assets/photo/type-conifer.jpg" alt="Хвойная фанера — миниатюра">
+            <img src="assets/photo/type-conifer.jpg" width="84" height="56" alt="Хвойная фанера — миниатюра">
             <span>Нажмите на миниатюру, чтобы открыть фото 600 × 400 px в новой вкладке.</span>
           </a>
         </div>
@@ -107,7 +115,7 @@
         <div class="foot">
           <a class="btn btn-normal" href="catalog.html#laminated" target="_self">Смотреть размеры и цены</a>
           <a class="thumb" href="assets/photo/type-laminated.jpg" target="_blank" rel="noopener">
-            <img src="assets/photo/type-laminated.jpg" alt="Ламинированная фанера — миниатюра">
+            <img src="assets/photo/type-laminated.jpg" width="84" height="56" alt="Ламинированная фанера — миниатюра">
             <span>Нажмите на миниатюру, чтобы открыть фото 600 × 400 px в новой вкладке.</span>
           </a>
         </div>
@@ -124,7 +132,7 @@
         <div class="foot">
           <a class="btn btn-normal" href="catalog.html#wet" target="_self">Смотреть размеры и цены</a>
           <a class="thumb" href="assets/photo/type-wet.jpg" target="_blank" rel="noopener">
-            <img src="assets/photo/type-wet.jpg" alt="Влагостойкая фанера — миниатюра">
+            <img src="assets/photo/type-wet.jpg" width="84" height="56" alt="Влагостойкая фанера — миниатюра">
             <span>Нажмите на миниатюру, чтобы открыть фото 600 × 400 px в новой вкладке.</span>
           </a>
         </div>
@@ -143,7 +151,7 @@
   <div class="table-frame" data-reveal>
     <div class="table-bg">
       <div class="table-scroll">
-        <table class="cmp">
+        <table class="cmp" background="assets/table-birch.jpg">
           <thead>
             <tr>
               <th scope="col">Материал</th>
@@ -155,34 +163,34 @@
           <tbody>
             <tr>
               <th scope="row"><a href="catalog.html#birch" target="_self"><img src="assets/photo/type-birch.jpg" alt="Берёзовая ФК">Берёзовая ФК</a></th>
-              <td data-label="Основа/покрытие">Берёзовый шпон, клей ФК</td>
-              <td data-label="Подходящие задачи">Мебель, интерьер, макеты</td>
-              <td data-label="Что учитывать">Для сухих помещений</td>
+              <td>Берёзовый шпон, клей ФК</td>
+              <td>Мебель, интерьер, макеты</td>
+              <td>Для сухих помещений</td>
             </tr>
             <tr>
               <th scope="row"><a href="catalog.html#conifer" target="_self"><img src="assets/photo/type-conifer.jpg" alt="Хвойная">Хвойная</a></th>
-              <td data-label="Основа/покрытие">Хвойный шпон</td>
-              <td data-label="Подходящие задачи">Черновая отделка, конструктив</td>
-              <td data-label="Что учитывать">Характеристики зависят от марки</td>
+              <td>Хвойный шпон</td>
+              <td>Черновая отделка, конструктив</td>
+              <td>Характеристики зависят от марки</td>
             </tr>
             <tr>
               <th scope="row"><a href="catalog.html#laminated" target="_self"><img src="assets/photo/type-laminated.jpg" alt="Ламинированная">Ламинированная</a></th>
-              <td data-label="Основа/покрытие">Фанера с плёночным покрытием</td>
-              <td data-label="Подходящие задачи">Опалубка, рабочие поверхности</td>
-              <td data-label="Что учитывать">Проверяйте состояние кромок</td>
+              <td>Фанера с плёночным покрытием</td>
+              <td>Опалубка, рабочие поверхности</td>
+              <td>Проверяйте состояние кромок</td>
             </tr>
             <tr>
               <th scope="row"><a href="catalog.html#wet" target="_self"><img src="assets/photo/type-wet.jpg" alt="Влагостойкая ФСФ">Влагостойкая ФСФ</a></th>
-              <td data-label="Основа/покрытие">Шпон, смола ФСФ</td>
-              <td data-label="Подходящие задачи">Влажные условия, внешние работы</td>
-              <td data-label="Что учитывать">Проверяйте класс эмиссии и назначение</td>
+              <td>Шпон, смола ФСФ</td>
+              <td>Влажные условия, внешние работы</td>
+              <td>Проверяйте класс эмиссии и назначение</td>
             </tr>
           </tbody>
         </table>
       </div>
       <div class="checklist" id="checklist">
         <div>
-          <strong>Перед заказом проверьте:</strong>
+          <b>Перед заказом проверьте:</b>
           <ul>
             <li class="check-240">Условия эксплуатации — сухое помещение или влажная среда;</li>
             <li class="check-200">Нагрузку и нужную толщину;</li>
@@ -211,6 +219,10 @@
       <li><a href="about.html" target="_self">О компании</a></li>
     </ul>
     <ul>
+      <li><a href="tasks.html" target="_self">Учебные задания</a></li>
+      <li class="fsub"><a href="task13.html" target="_self">13. DOM_JS</a></li>
+      <li class="fsub"><a href="task14.html" target="_self">14. Кириллица → латиница</a></li>
+      <li class="fsub"><a href="algo.html" target="_self">14. Алгоритмическая задача</a></li>
       <li class="fsub"><a href="plywood.html#table" target="_self">Сравнительная таблица</a></li>
       <li class="fsub"><a href="https://fanerra.ru" target="_blank" rel="noopener">fanerra.ru — о фанере ↗</a></li>
     </ul>
